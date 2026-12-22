@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 32" width="1080" height="32" role="img"><title>Animated Divider</title><defs>
+<linearGradient id="a"><stop stop-color="#51e7ff"/><stop offset=".5" stop-color="#a88aff"/><stop offset="1" stop-color="#59efbc"/></linearGradient>
+<radialGradient id="b"><stop stop-color="#302573"/><stop offset="1" stop-color="#080f20"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8bbaff" opacity=".07"/></pattern>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter></defs><path d="M0 12H450L462 22H618L630 12H1080" fill="none" stroke="url(#a)" stroke-width="2" opacity="1"></path><circle cx="0" cy="0" fill="#51e7ff" r="4"><animateMotion dur="7s" path="M0 12H450L462 22H618L630 12H1080" repeatCount="indefinite"/></circle><circle cx="0" cy="0" fill="#a88aff" r="4"><animateMotion dur="11s" path="M0 12H450L462 22H618L630 12H1080" repeatCount="indefinite"/></circle></svg>
